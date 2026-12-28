@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochi Grove · 366 Stream Deck XL controls for Mac and OBS Studio</title>
-<meta name="description" content="Explore 366 illustrated actions for macOS, OBS Studio, Codex, Claude and 20 everyday apps. Try the interactive Stream Deck XL layout. Six profiles for US$7.99 once.">
+<meta name="description" content="Explore 366 illustrated actions for macOS, OBS Studio, Codex, Claude and 20 everyday apps. Browse all 40 Stream Deck XL pages. Six profiles for US$7.99 once.">
 <meta name="author" content="Srdjan Kotarlic">
 <meta name="theme-color" content="#0c0c0c">
 <meta property="og:type" content="product">
@@ -20,22 +20,25 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mochi Grove","applicationCategory":"MultimediaApplication","operatingSystem":"macOS 13+","author":{"@type":"Person","name":"Srdjan Kotarlic"},"softwareRequirements":"Stream Deck desktop 6.9 or later","hardwareRequirements":"Stream Deck XL (32 keys)","url":"https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/","image":"https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/images/mochi-grove-xl.jpg","offers":[{"@type":"Offer","url":"https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl","price":"7.99","priceCurrency":"USD"},{"@type":"Offer","url":"https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl","price":"7.99","priceCurrency":"USD"}]}</script>
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="stylesheet" href="grove.css">
+<link rel="stylesheet" href="explore.css">
 </head>
 <body class="home">
 <header class="wrap top">
  <a href="#home"><img src="images/icon.png" width="40" height="40" alt=""><span class="name">Mochi Grove</span></a>
+ <nav aria-label="Quick links"><a href="#catalog">All 366 keys</a><a href="#price">Buy · $7.99</a></nav>
 </header>
 <main>
 <section class="hero" id="home"><div class="wrap">
  <img class="logo" src="images/icon.png" width="256" height="256" alt="">
  <h1>Mochi Grove for Stream Deck XL</h1>
  <p class="lead"><strong>366 illustrated controls</strong> and six profiles for <strong>US$7.99 once</strong>. Cue an OBS scene, mute your Mac’s mic or start a timer. A different mushroom marks each command in the Grove style.</p>
+ <div class="ribbon" id="ribbon" role="group" aria-label="Featured controls"></div>
  <p class="byline">By <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, independent developer of live-production tools</p>
  <div class="checkout"><a class="btn primary" href="https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl">Buy on itch.io · $7.99</a><a class="btn" href="https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl">Buy on Gumroad · $7.99</a></div>
  <p class="how">Requires macOS 13 or later and a 32-key Stream Deck XL.</p>
- <p class="more"><a href="#preview">Try 32 keys</a><a href="https://github.com/srdjankotarlic/mochi-grove-stream-deck-xl">GitHub</a></p>
+ <p class="more"><a href="#catalog">Explore all 366 keys ↓</a><a href="#preview">Try six XL profiles</a><a href="https://github.com/srdjankotarlic/mochi-grove-stream-deck-xl">GitHub</a></p>
  <nav class="soft" aria-label="On this page">
-  <a href="#inside">What's inside</a><a href="#profiles">Six profiles</a><a href="#obs">OBS Studio</a><a href="#mac">Mac controls</a><a href="#apps">App shortcuts</a><a href="#editors">Codex &amp; Claude</a><a href="#styles">Four styles</a><a href="#requirements">Setup</a><a href="#faq">FAQ</a>
+  <a href="#profiles">Compare profiles</a><a href="#meters">Live readings</a><a href="#obs">OBS Studio</a><a href="#mac">Mac controls</a><a href="#apps">App shortcuts</a><a href="#editors">Codex &amp; Claude</a><a href="#styles">Four styles</a><a href="#requirements">Setup</a><a href="#faq">FAQ</a>
  </nav>
  <figure class="bleed">
   <img src="images/mochi-grove-xl.jpg" width="2560" height="1440" alt="Stream Deck XL with Mochi Grove volume, mic, OBS and timer keys on a wooden desk" fetchpriority="high">
@@ -44,27 +47,58 @@
 </div></section>
 
 <section class="keys" id="inside"><div class="wrap">
- <h2>What's inside</h2>
- <p class="intro">Try the first page of Forest Plus XL. Select a key to see what it does. This demo leaves your Mac and OBS untouched.</p>
- <div class="inside" id="preview">
+ <div id="catalog">
+  <h2>Explore all 366 controls</h2>
+  <p class="intro">Pick a key to see how it works, compare its four styles and find it on your XL. The 83 Mac controls include 19 presets for jobs like opening a folder or moving a window.</p>
+  <div id="groups" class="tabs" role="group" aria-label="Filter by collection"></div>
+  <div class="fields">
+   <label>Find a key<input type="search" placeholder="Try battery, replay or Keynote" id="query" autocomplete="off"></label>
+   <label><span id="filter-title">Task or app</span><select id="filter"></select></label>
+   <label>Artwork<select id="artwork"><option>Grove</option><option>Moss</option><option>Wild</option><option>Neon</option></select></label>
+  </div>
+  <div class="results"><p id="total" role="status"></p><button id="allTop" class="plain" type="button" hidden>Show all</button><button id="reset" class="plain" type="button">Reset filters</button></div>
+  <div id="cards" class="cards" data-look="grove"></div>
+  <div class="reveal"><button class="btn" id="more" type="button">Show more</button><button class="btn primary" id="all" type="button">Show all 366</button><button class="plain" id="collapse" type="button" hidden>Back to filters ↑</button></div>
+  <p class="index-link"><a href="https://github.com/srdjankotarlic/mochi-grove-stream-deck-xl/blob/main/COMMANDS.md">Read the full command list on GitHub ↗</a></p>
+ </div>
+ <dialog id="key" aria-labelledby="heading">
+  <div class="head"><span id="category"></span><button aria-label="Close" id="close" type="button" autofocus>×</button></div>
+  <h2 id="heading"></h2>
+  <p id="explain"></p>
+  <div id="looks"></div>
+  <h3>Find this key on your XL</h3>
+  <div id="locations"></div>
+  <div class="foot"><a href="#catalog" id="return">All controls</a><a href="#price">Get Mochi Grove · $7.99</a></div>
+ </dialog>
+</div></section>
+
+<section class="keys" id="preview"><div class="wrap">
+ <h2>Six XL profiles. 40 pages.</h2>
+ <p class="intro">Choose a layout and tap a key to read its instructions. The arrows turn the page. This preview uses sample readings and leaves your Mac and OBS untouched.</p>
+ <div class="inside">
+  <div class="fields">
+   <label>Profile<select id="profile"></select></label>
+   <label>Page<select id="page"></select></label>
+   <div class="turn"><button id="prev" type="button" aria-label="Previous page">←</button><button id="next" type="button" aria-label="Next page">→</button></div>
+  </div>
   <div class="deck" id="keys" role="group" aria-label="First page of Forest Plus XL"></div>
   <noscript><img src="images/home.png" width="1268" height="488" alt="First three rows of Forest Plus XL with audio, desktop and OBS controls"></noscript>
   <div class="detail" aria-live="polite" aria-atomic="true">
    <div id="zoom" aria-hidden="true"></div>
-   <div><h3 id="name">Forest Plus XL</h3><p id="tip">Enable JavaScript to explore all 32 keys.</p></div>
+   <div><h3 id="name">Forest Plus XL</h3><p id="tip">Enable JavaScript to explore the keys.</p><a href="#catalog" id="inspect">Compare four styles</a></div>
   </div>
  </div>
  <h3 id="profiles">Six ready-to-use profiles</h3>
- <p class="intro">Start with all 366 commands or import just the layouts you need. Each profile uses the same plugin.</p>
+ <p class="intro">Start with all 366 commands or import just the layouts you need. Each profile uses the same plugin. The totals count each command once, even when it appears on several pages.</p>
  <table>
   <thead><tr><th scope="col">Profile</th><th scope="col">What you can do</th><th scope="col">Layout</th></tr></thead>
   <tbody>
-   <tr><td><a href="#preview">Forest Plus XL</a></td><td>Keep the full set together, from sound and scenes to app shortcuts.</td><td>366 commands · 13 pages</td></tr>
-   <tr><td><a href="#obs">Neon XL</a></td><td>Run OBS Studio with dedicated scene, source, audio and output controls.</td><td>57 commands · 2 pages</td></tr>
-   <tr><td><a href="#mac">Mac XL</a></td><td>Arrange windows, manage files, control music and check system activity.</td><td>83 commands · 3 pages</td></tr>
-   <tr><td><a href="#apps">Wild XL</a></td><td>Launch 20 Mac apps and use seven shortcuts for each.</td><td>160 commands · 6 pages</td></tr>
-   <tr><td><a href="#editors">Codex + Claude XL</a></td><td>Use 33 controls per app, including a shared page for menu navigation.</td><td>66 commands · 3 pages</td></tr>
-   <tr><td>Still XL</td><td>Customize a second copy of Forest Plus and keep the original intact.</td><td>366 commands · 13 pages</td></tr>
+   <tr><td><a href="#preview/1/1">Forest Plus XL</a></td><td>Keep the full set together, from sound and scenes to app shortcuts.</td><td>366 commands · 13 pages</td></tr>
+   <tr><td><a href="#preview/3/1">Neon XL</a></td><td>Run OBS Studio with dedicated scene, source, audio and output controls.</td><td>57 commands · 2 pages</td></tr>
+   <tr><td><a href="#preview/2/1">Mac XL</a></td><td>Arrange windows, manage files, control music and check system activity.</td><td>83 commands · 3 pages</td></tr>
+   <tr><td><a href="#preview/4/1">Wild XL</a></td><td>Launch 20 Mac apps and use seven shortcuts for each.</td><td>160 commands · 6 pages</td></tr>
+   <tr><td><a href="#preview/5/1">Codex + Claude XL</a></td><td>Use 33 controls per app, including a shared page for menu navigation.</td><td>66 commands · 3 pages</td></tr>
+   <tr><td><a href="#preview/6/1">Still XL</a></td><td>Customize a second copy of Forest Plus and keep the original intact.</td><td>366 commands · 13 pages</td></tr>
   </tbody>
  </table>
 </div></section>
@@ -87,21 +121,25 @@
    <div class="samples" role="img" aria-label="OBS controls including Scene, Source Tally, Virtual Camera, Replay, Push to Talk, Fade, Lower Third and Countdown"><img src="images/obs-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
    <h3>OBS Studio</h3>
    <p>Cue a camera in Preview and check the shot before taking it live. Hold to talk, fade a source or save the last replay.</p>
+   <a class="see" href="#catalog/obs">Explore 57 OBS controls →</a>
   </section>
   <section id="mac">
    <div class="samples" role="img" aria-label="Mac keys for window placement, Dark Mode, Shortcuts, screen lock, keeping the Mac awake, network activity and focus sessions"><img src="images/mac-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
    <h3>Mac controls</h3>
-   <p>Put two windows side by side, run a Shortcut or keep the Mac awake during a presentation. Start a focus timer when the show wraps.</p>
+   <p>Put two windows side by side, run a Shortcut or keep the Mac awake during a presentation. Check the <a href="#key/mac-battery">battery percentage</a> and open Battery settings with one tap.</p>
+   <a class="see" href="#catalog/mac">Explore 83 Mac controls →</a>
   </section>
   <section id="apps">
    <div class="samples" role="img" aria-label="Shortcuts for Safari, Notes, Calendar, Mail, Music, VLC, Keynote and PowerPoint"><img src="images/apps-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
    <h3>20 everyday apps</h3>
    <p>Reopen a Safari tab, turn a note into a checklist or start a Keynote presentation. <a href="#app-list">See all 20 apps</a>.</p>
+   <a class="see" href="#catalog/apps">Explore 160 app controls →</a>
   </section>
   <section id="editors">
    <div class="samples" role="img" aria-label="Codex and Claude controls for threads, files, search, terminal, prompts and model menus"><img src="images/editors-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
    <h3>Codex &amp; Claude</h3>
    <p>Show or hide either app, find a file in Codex or copy a prompt for review in Claude. Open a model menu from an active conversation. <a href="#models">Check menu support</a>.</p>
+   <a class="see" href="#catalog/codex">33 for Codex →</a> <a class="see" href="#catalog/claude">33 for Claude →</a>
   </section>
  </div>
 </div></section>
@@ -145,6 +183,10 @@
 <section class="row" id="faq"><div class="wrap">
  <h2>FAQ</h2>
  <div class="body">
+  <h3>How are the 366 controls counted?</h3>
+  <p>There are <a href="#catalog/mac">83 Mac controls</a>, <a href="#catalog/obs">57 OBS controls</a>, <a href="#catalog/apps">160 controls for 20 apps</a> and 33 each for <a href="#catalog/codex">Codex</a> and <a href="#catalog/claude">Claude</a>. The Mac set combines 64 base actions with 19 presets. Each everyday app gets a launch key and seven shortcuts. Extra styles, repeated placements and navigation arrows do not increase the count.</p>
+  <h3>What can I check on a MacBook?</h3>
+  <p>The <a href="#key/mac-battery">Battery key</a> shows charge and warns you when it runs low. Tap it to open Battery settings. Browse <a href="#catalog/mac/power">all nine Power controls</a> or see the <a href="#catalog/mac/monitor">system monitors</a> for CPU, memory and network activity.</p>
   <h3>Which microphone does the first row control?</h3>
   <p>It controls the Mac’s audio input. To mute just one OBS source, add an OBS Mute key and select that source.</p>
   <h3>How do I connect my own OBS scenes?</h3>
@@ -162,25 +204,6 @@
  <p>Independent software by <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>. Hardware, apps and third-party subscriptions are separate.</p>
  <a href="#home">Back to top ↑</a>
 </div></footer>
-<script src="keys.js"></script>
-<script>
-const grid=document.getElementById('keys')
-const note={3:'Choose an OBS source separately to mute a single input.',20:'This can change your live Program. Rehearse offline.',23:'Check the OBS output path first.'}
-buttons.concat([{name:'Next page',tip:'On your XL, this arrow opens the Workspace page. This preview shows page one.'}]).forEach((e,i)=>{
- const b=document.createElement('button')
- b.type='button'
- b.setAttribute('aria-label',e.name)
- if(e.jpg){const im=new Image();im.src='data:image/jpeg;base64,'+e.jpg;im.alt='';im.width=144;im.height=144;b.append(im)}else b.textContent='→'
- b.onclick=()=>{
-  for(const x of grid.children)x.setAttribute('aria-pressed',String(x===b))
-  const zoom=document.getElementById('zoom')
-  if(zoom)zoom.replaceChildren(b.firstChild.cloneNode(true))
-  document.getElementById('name').textContent=e.name
-  const text=i===20?'Transition from Preview to Program with Auto, Cut or a chosen transition.':e.tip
-  document.getElementById('tip').textContent=[text,note[i]].filter(Boolean).join(' ')
- }
- grid.append(b)
-})
-grid.children[27].click()
-</script>
+<script src="library.js"></script>
+<script src="explore.js"></script>
 </body></html>

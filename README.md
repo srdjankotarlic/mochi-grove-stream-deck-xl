@@ -10,7 +10,7 @@ By [Srdjan Kotarlic](https://srdjankotarlic.github.io/), independent developer o
 
 **[Buy on itch.io · $7.99](https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl)** &nbsp; · &nbsp; **[Buy on Gumroad · $7.99](https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl)**
 
-[Website](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/) · [Try all 32 keys](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#preview) · [What's included](#whats-included) · [Compatibility](#compatibility) · [Getting started](#getting-started)
+[Website](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/) · [All 366 keys](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog) · [Try 40 pages](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#preview) · [What's included](#whats-included) · [Compatibility](#compatibility) · [Getting started](#getting-started)
 
 ![Illustrative hardware mockup with the Mochi Grove artwork on an XL](docs/images/mochi-grove-xl.jpg)
 
@@ -18,13 +18,17 @@ By [Srdjan Kotarlic](https://srdjankotarlic.github.io/), independent developer o
 
 ## What's included
 
+[**Browse all 366 illustrated keys**](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog) · [**Read every command description**](COMMANDS.md)
+
+Select any key to compare the four styles and jump to its exact row and column. Try [Battery](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#key/mac-battery) or [Stopwatch](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#key/mac-stopwatch). The Mac count includes 19 presets. Repeated keys and page arrows add nothing to the count.
+
 | Controls | What you can do |
 | --- | --- |
-| **57 for OBS Studio** | Cue Preview, transition to Program, switch sources, mute an input, monitor signal levels and check your recording time. |
-| **83 for macOS** | Arrange windows, run Shortcuts, control sound, open folders, capture the screen and track system activity. |
-| **160 for 20 everyday apps** | Launch an app and use seven shortcuts for that app. Start a Keynote presentation, make a Notes checklist or reopen a browser tab. |
-| **33 for Codex** | Show or hide the desktop app, start a thread, find a file and navigate menus. |
-| **33 for Claude** | Switch to Claude, find text, navigate its interface and copy an editable prompt for review. |
+| **[57 for OBS Studio](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog/obs)** | Cue Preview, transition to Program, switch sources, mute an input, monitor signal levels and check your recording time. |
+| **[83 for macOS](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog/mac)** | Arrange windows, run Shortcuts, control sound, open folders, capture the screen and track system activity. |
+| **[160 for 20 everyday apps](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog/apps)** | Launch an app and use seven shortcuts for that app. Start a Keynote presentation, make a Notes checklist or reopen a browser tab. |
+| **[33 for Codex](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog/codex)** | Show or hide the desktop app, start a thread, find a file and navigate menus. |
+| **[33 for Claude](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog/claude)** | Switch to Claude, find text, navigate its interface and copy an editable prompt for review. |
 
 ![The first three rows of Forest Plus XL with sound, Mac and OBS controls](docs/images/home.png)
 

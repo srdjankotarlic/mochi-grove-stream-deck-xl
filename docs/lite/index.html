@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mochi Grove Lite 1.0.0 · Stream Deck setup and help for Mac</title>
+<meta name="description" content="Set up Mochi Grove Lite for Stream Deck on Mac. Add your first key, connect OBS Studio, and check the settings and gestures for all 20 actions.">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="icon" href="../images/icon.png" type="image/png">
+<link rel="stylesheet" href="../grove.css">
+<style>
+.lite .wrap{width:min(1120px,100% - 64px)}
+.lite .top{justify-content:space-between;border-bottom:1px solid var(--line)}
+.version,.lite dd,.lite figcaption,.lite .intro,.lite .notes p{color:var(--sub)}
+.version,.lite figcaption{font-size:16px}
+.lite .opening{padding:clamp(34px,6vw,76px) 0 32px}
+.lite h1{max-width:14em;text-wrap:balance}
+.lite .intro{margin:20px 0 24px;max-width:43em;font-size:20px}
+.lite .soft{font-size:17px}
+.lite .row>.wrap{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:30px 56px;padding-block:46px}
+.lite .body,.lite .control,.lite .control>div{min-width:0}
+.lite strong,.lite dt,.lite footer a,.lite .notes summary{color:var(--text)}
+.lite strong,.lite dt{font-weight:600}
+.lite h2{font-size:clamp(27px,3vw,39px)}
+.lite ol li+li{margin-top:8px}
+.lite .lookbook{display:grid;grid-template-columns:repeat(4,minmax(0,98px));gap:clamp(8px,2vw,22px);margin-top:24px}
+.lite .lookbook figure{grid-column:auto;text-align:center}
+.lite figcaption{margin:8px 0 0}
+.key{display:block;width:100%;aspect-ratio:1;border-radius:13%;background:#1d1d1e url("../images/keys-grove.webp") no-repeat;background-size:2000% 1900%;background-position:calc(var(--x)*100% / 19) calc(var(--y)*100% / 18)}
+.key.moss{background-image:url("../images/keys-moss.webp")}
+.key.wild{background-image:url("../images/keys-wild.webp")}
+.key.neon{background-image:url("../images/keys-neon.webp")}
+.lite .guide{margin:0}
+.lite .control{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:20px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}
+.lite .control:first-child{padding-top:0}
+.lite .control:last-child{border:0;padding-bottom:0}
+.lite dt,.lite dd{grid-column:2;margin:0;line-height:1.45}
+.lite dt{grid-row:1}
+.lite dd{grid-row:2;font-size:17px;margin-top:4px}
+.lite dt .key{position:absolute;left:0;top:20px;width:72px}
+.lite .control{position:relative;min-height:112px}
+.lite .control:first-child{min-height:92px}
+.lite .control:first-child .key{top:0}
+.lite .notes details{border-bottom:1px solid var(--line);padding-bottom:16px}
+.lite summary{cursor:pointer}
+.lite summary+p{padding-top:10px}
+.lite footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px 24px}
+@media(max-width:860px){
+ .lite .wrap{width:calc(100% - 40px)}
+ .lite .row>.wrap{grid-template-columns:minmax(0,1fr);padding-block:34px;gap:24px}
+ .lite .control{grid-template-columns:58px minmax(0,1fr);column-gap:14px}
+ .lite dt .key{width:58px}
+ .lite .intro{font-size:18px}
+ .lite .soft{gap:9px 20px}
+ .version,.lite figcaption{font-size:14px}
+}
+</style>
+</head>
+<body class="lite" id="top">
+<header class="wrap top">
+ <a href="#top"><img src="../images/icon.png" alt="" width="40" height="40"><span class="name">Mochi Grove Lite</span></a>
+ <span class="version">v1.0.0</span>
+</header>
+<main>
+ <div class="wrap opening">
+  <h1>Set up your first key</h1>
+  <p class="intro">Mochi Grove Lite includes 12 Mac actions and 8 for OBS Studio. You’ll need macOS 13 or later and the Stream Deck desktop app 6.9 or later. The Mac keys work without OBS Studio. For OBS controls, use OBS Studio 28 or later.</p>
+  <nav class="soft" aria-label="On this page">
+   <a href="#start">Quick start</a><a href="#mac">Mac keys</a><a href="#connect">Connect OBS</a><a href="#obs">OBS keys</a><a href="#help">Troubleshooting</a><a href="#privacy">Privacy</a>
+  </nav>
+ </div>
+ <section class="row" id="start"><div class="wrap">
+  <h2>Quick start</h2>
+  <div class="body">
+   <ol>
+    <li>Open Stream Deck and select your device and an existing or new profile. Lite comes with individual actions. There’s no profile to import.</li>
+    <li>Expand <strong>Mochi Grove Lite</strong> in the action list. Drag <strong>Stopwatch</strong> onto an empty key.</li>
+    <li>Tap the key to start counting up. Tap again to pause. Hold for 0.8 seconds to reset to zero.</li>
+    <li>Select the key in Stream Deck. Under <strong>Artwork</strong>, pick any of the four styles. This changes only the appearance of that key. Repeat for any other action.</li>
+   </ol>
+   <div class="lookbook" style="--x:6;--y:1" role="group" aria-label="The same Stopwatch key in all four styles">
+    <figure><span class="key" aria-hidden="true"></span><figcaption>Grove</figcaption></figure>
+    <figure><span class="key moss" aria-hidden="true"></span><figcaption>Moss</figcaption></figure>
+    <figure><span class="key wild" aria-hidden="true"></span><figcaption>Wild</figcaption></figure>
+    <figure><span class="key neon" aria-hidden="true"></span><figcaption>Neon</figcaption></figure>
+   </div>
+   <p class="note">Lite works on its own. If you use a 32-key XL, you can also <a href="../#catalog">compare all 366 keys in the full edition</a> and <a href="../#preview">preview its six profiles</a>. Both editions can be installed side by side.</p>
+   <p class="note">The examples show the same Stopwatch action. The illustrations stay still while times, meters and status labels update.</p>
+  </div>
+ </div></section>
+ <section class="row" id="mac"><div class="wrap">
+  <h2>Mac keys</h2>
+  <dl class="guide">
+   <div class="control" data-action="mac.quieter"><dt><span class="key" style="--x:0;--y:0" aria-hidden="true"></span>Volume Down</dt><dd>Lower the Mac output volume. The default step is six percentage points.</dd></div>
+   <div class="control" data-action="mac.volume"><dt><span class="key" style="--x:1;--y:0" aria-hidden="true"></span>Volume</dt><dd>Raise output volume by six points. Change <strong>Key press</strong> to lower it or set a fixed level instead.</dd></div>
+   <div class="control" data-action="mac.mute"><dt><span class="key" style="--x:2;--y:0" aria-hidden="true"></span>Mute Sound</dt><dd>Toggle sound from your Mac’s output device. Your microphone stays unchanged.</dd></div>
+   <div class="control" data-action="mac.micmute"><dt><span class="key" style="--x:3;--y:0" aria-hidden="true"></span>Microphone</dt><dd>Tap to mute or restore the Mac input level. You can also choose <strong>Push to talk</strong> or <strong>Push to mute</strong> for hold-and-release control.</dd></div>
+   <div class="control" data-action="mac.playpause"><dt><span class="key" style="--x:7;--y:0" aria-hidden="true"></span>Play / Pause</dt><dd>Control Music or Spotify. The default follows the active player. Choose one under <strong>Player</strong> to keep the key tied to that app.</dd></div>
+   <div class="control" data-action="mac.nexttrack"><dt><span class="key" style="--x:8;--y:0" aria-hidden="true"></span>Next Track</dt><dd>Skip to the next track in Music or Spotify. Choose the same player as Play / Pause.</dd></div>
+   <div class="control" data-action="mac.spotlight"><dt><span class="key" style="--x:12;--y:0" aria-hidden="true"></span>Spotlight</dt><dd>Send Command–Space to open Spotlight. Keep this shortcut assigned to Spotlight in macOS.</dd></div>
+   <div class="control" data-action="mac.screenshot"><dt><span class="key" style="--x:14;--y:0" aria-hidden="true"></span>Screenshot</dt><dd>Drag to select an area by default. Use <strong>Capture</strong> to choose a window, the whole screen or the screenshot tools.</dd></div>
+   <div class="control" data-action="mac.clock"><dt><span class="key" style="--x:4;--y:1" aria-hidden="true"></span>Clock</dt><dd>See your local time in 24-hour format. Choose another time zone or switch to 12-hour time. Tap to open Clock.</dd></div>
+   <div class="control" data-action="mac.timer"><dt><span class="key" style="--x:5;--y:1" aria-hidden="true"></span>Timer</dt><dd>Count down from five minutes or enter a different duration. Tap to start, pause or resume. Hold for 0.8 seconds to reset. The countdown is silent by default. Choose a sound under <strong>Alarm</strong> for an audible alert.</dd></div>
+   <div class="control" data-action="mac.stopwatch"><dt><span class="key" style="--x:6;--y:1" aria-hidden="true"></span>Stopwatch</dt><dd>Count up from zero. Tap to start, pause or resume. Hold for 0.8 seconds to clear the elapsed time.</dd></div>
+   <div class="control" data-action="mac.cpu"><dt><span class="key" style="--x:7;--y:1" aria-hidden="true"></span>CPU</dt><dd>Watch processor load on a rolling graph. Tap to open Activity Monitor.</dd></div>
+  </dl>
+ </div></section>
+ <section class="row" id="connect"><div class="wrap">
+  <h2>Connect OBS</h2>
+  <div class="body">
+   <p>Use OBS Studio 28 or later with obs-websocket 5. The Mac actions work independently.</p>
+   <ol>
+    <li>In OBS, open <strong>Tools → WebSocket Server Settings</strong>. Enable the WebSocket server and authentication, then apply your changes.</li>
+    <li>Open <strong>Show Connect Info</strong> in OBS. Keep this window out of your stream.</li>
+    <li>Drag <strong>On Air Light</strong> onto a spare key. Select it in Stream Deck and expand <strong>OBS connection</strong> in the key settings.</li>
+    <li>For OBS on this Mac, enter <code>127.0.0.1</code> under <strong>Computer</strong>. Enter the <strong>Port</strong> shown in OBS, usually <code>4455</code>, and its WebSocket <strong>Password</strong>. Lite requires manual setup.</li>
+    <li>Click <strong>Save and connect</strong>. Wait for <strong>Connected</strong>. All Lite OBS keys share this connection. Check On Air Light against the status in OBS before adding controls.</li>
+   </ol>
+   <p class="note">Rehearse before starting a stream. Scene and Take Transition can change Program, the output your audience sees. For a preview-only Scene key, turn on Studio Mode, set <strong>Press sends to</strong> to <strong>Preview</strong> and leave <strong>Press again to take</strong> off.</p>
+  </div>
+ </div></section>
+ <section class="row" id="obs"><div class="wrap">
+  <h2>OBS keys</h2>
+  <dl class="guide">
+   <div class="control" data-action="obs.tag"><dt><span class="key" style="--x:16;--y:0" aria-hidden="true"></span>Open OBS</dt><dd>Launch or focus OBS Studio on this Mac. This key works before you connect the WebSocket server.</dd></div>
+   <div class="control" data-action="obs.studio"><dt><span class="key" style="--x:18;--y:0" aria-hidden="true"></span>Studio Mode</dt><dd>Toggle the separate Preview and Program views in OBS.</dd></div>
+   <div class="control" data-action="obs.scene"><dt><span class="key" style="--x:0;--y:3" aria-hidden="true"></span>Scene</dt><dd>Choose a scene. By default, outside Studio Mode it goes directly to Program. In Studio Mode it goes to Preview. <strong>Press again to take</strong> is off by default in Lite. If you enable it, pressing a scene already in Preview can take it live.</dd></div>
+   <div class="control" data-action="obs.transition"><dt><span class="key" style="--x:0;--y:1" aria-hidden="true"></span>Take Transition</dt><dd>In Studio Mode, send Preview to Program. The default uses the current OBS transition. You can also choose a cut or a specific transition.</dd></div>
+   <div class="control" data-action="obs.mute"><dt><span class="key" style="--x:16;--y:3" aria-hidden="true"></span>Mute Audio Source</dt><dd>Choose an <strong>Audio source</strong> and tap to toggle its mute state in OBS. The dB value shows gain. The bar shows audio peaks.</dd></div>
+   <div class="control" data-action="obs.source"><dt><span class="key" style="--x:7;--y:4" aria-hidden="true"></span>Source Visibility</dt><dd>Choose a scene, then a source. Tap to show or hide it. Leaving the scene blank targets the current Program scene.</dd></div>
+   <div class="control" data-action="obs.record"><dt><span class="key" style="--x:3;--y:1" aria-hidden="true"></span>Record</dt><dd>Tap to start recording. With the default <strong>Stop safety</strong> setting, hold for 0.7 seconds to stop. Check the recording path in OBS before testing.</dd></div>
+   <div class="control" data-action="obs.onair"><dt><span class="key" style="--x:1;--y:1" aria-hidden="true"></span>On Air Light</dt><dd>Check streaming and recording status. Pressing this key only displays status and leaves both outputs unchanged.</dd></div>
+  </dl>
+ </div></section>
+ <section class="row" id="help" aria-labelledby="support"><div class="wrap">
+  <h2 id="support">Help and troubleshooting</h2>
+  <div class="body notes">
+   <details><summary>Why does a Mac key ask for access?</summary><p>Check System Settings → Privacy &amp; Security. Spotlight may need Accessibility. Music and Spotify may need Automation. Allow the requesting app only the access needed for the action you chose, then retry.</p></details>
+   <details><summary>Why does the microphone still sound live?</summary><p>Microphone changes the default Mac input. Some interfaces control gain in hardware, and OBS may use a different input. For one OBS channel, use the OBS Mute Audio Source key and select its source. Verify the result in the OBS mixer.</p></details>
+   <details><summary>What do OFFLINE and PASSWORD mean?</summary><p>Check that OBS is running, the server is enabled and the host and port match. For PASSWORD, copy the WebSocket password from OBS again, then click Save and connect.</p></details>
+   <details><summary>Why is a scene or source missing?</summary><p>Check the scene collection in OBS. After renaming a source or switching collections, select the correct scene and source again. For an empty audio list, add an input to the OBS mixer first.</p></details>
+  </div>
+ </div></section>
+ <section class="row" id="privacy"><div class="wrap">
+  <h2>Privacy</h2>
+  <div class="body">
+   <p>Lite saves the OBS host, port and password in Stream Deck’s global settings for this plugin. It does not read the password from your OBS configuration. Enter it only in the key settings and keep it out of screenshots and support requests.</p>
+   <p>OBS commands, status and enabled previews travel over the connection you configure. Use the local address above for OBS on this Mac. The WebSocket connection is unencrypted, so keep it on a trusted network. To hide scene images on a key, set <strong>Live preview</strong> to <strong>Off</strong>.</p>
+  </div>
+ </div></section>
+</main>
+<footer><div class="wrap"><a href="#top">Back to top</a><a href="../#catalog">Compare with the full Mochi Grove catalog</a></div></footer>
+</body>
+</html>

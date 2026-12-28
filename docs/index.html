@@ -6,8 +6,8 @@
 <title>Mochi Grove · 366 Stream Deck XL controls for Mac and OBS Studio</title>
 <meta name="description" content="Explore 366 illustrated actions for macOS, OBS Studio, Codex, Claude and 20 everyday apps. Try the interactive Stream Deck XL layout. Six profiles for US$7.99 once.">
 <meta name="author" content="Srdjan Kotarlic">
-<meta name="theme-color" content="#183c31">
-<meta property="og:type" content="website">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:type" content="product">
 <meta property="og:title" content="Mochi Grove for Mac · 366 Stream Deck XL controls">
 <meta property="og:description" content="Preview the keys for OBS Studio, Mac shortcuts, Codex and Claude. US$7.99 for one plugin and six layouts.">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,96 +19,149 @@
 <meta property="product:price:currency" content="USD">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mochi Grove","applicationCategory":"MultimediaApplication","operatingSystem":"macOS 13+","author":{"@type":"Person","name":"Srdjan Kotarlic"},"softwareRequirements":"Stream Deck desktop 6.9 or later","hardwareRequirements":"Stream Deck XL (32 keys)","url":"https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/","image":"https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/images/mochi-grove-xl.jpg","offers":[{"@type":"Offer","url":"https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl","price":"7.99","priceCurrency":"USD"},{"@type":"Offer","url":"https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl","price":"7.99","priceCurrency":"USD"}]}</script>
 <link rel="icon" type="image/png" href="images/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="grove.css">
 </head>
-<body>
+<body class="home">
 <header class="wrap top">
- <a class="brand" href="#home"><img width="44" height="44" alt="" src="images/icon.png"><span>Deck Atelier</span></a>
- <nav aria-label="Product"><a href="#preview">Try the keys</a><a href="#inside">What's inside</a><a href="#requirements">Setup</a><a href="#price">US$7.99</a></nav>
+ <a href="#home"><img src="images/icon.png" width="40" height="40" alt=""><span class="name">Mochi Grove</span></a>
 </header>
 <main>
- <section id="home" class="wrap hero pair">
-  <div>
-   <small class="kicker">Stream Deck XL &nbsp; / &nbsp; Mac edition</small>
-   <h1>Mochi <br><em>Grove</em></h1>
-   <p class="lead">Mute the mic, cue the next scene and keep an eye on the clock. Each of the 366 controls has its own illustrated mushroom in Grove.</p>
-   <p class="price"><b>US$7.99 once</b> <span>One plugin · Six profiles</span></p>
-   <div class="actions"><a class="button primary" href="https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl">Buy on itch.io</a><a class="button" href="https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl">Buy on Gumroad</a></div>
-   <p class="hint">Mac only · 32-key XL · <a href="#requirements">Check compatibility</a></p>
+<section class="hero" id="home"><div class="wrap">
+ <img class="logo" src="images/icon.png" width="256" height="256" alt="">
+ <h1>Mochi Grove for Stream Deck XL</h1>
+ <p class="lead"><strong>366 illustrated controls</strong> and six profiles for <strong>US$7.99 once</strong>. Cue an OBS scene, mute your Mac’s mic or start a timer. A different mushroom marks each command in the Grove style.</p>
+ <p class="byline">By <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, independent developer of live-production tools</p>
+ <div class="checkout"><a class="btn primary" href="https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl">Buy on itch.io · $7.99</a><a class="btn" href="https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl">Buy on Gumroad · $7.99</a></div>
+ <p class="how">Requires macOS 13 or later and a 32-key Stream Deck XL.</p>
+ <p class="more"><a href="#preview">Try 32 keys</a><a href="https://github.com/srdjankotarlic/mochi-grove-stream-deck-xl">GitHub</a></p>
+ <nav class="soft" aria-label="On this page">
+  <a href="#inside">What's inside</a><a href="#profiles">Six profiles</a><a href="#obs">OBS Studio</a><a href="#mac">Mac controls</a><a href="#apps">App shortcuts</a><a href="#editors">Codex &amp; Claude</a><a href="#styles">Four styles</a><a href="#requirements">Setup</a><a href="#faq">FAQ</a>
+ </nav>
+ <figure class="bleed">
+  <img src="images/mochi-grove-xl.jpg" width="2560" height="1440" alt="Stream Deck XL with Mochi Grove volume, mic, OBS and timer keys on a wooden desk" fetchpriority="high">
+  <figcaption>Forest Plus XL · Photo illustration with sample readings. Device photo by Josh Sorenson on Pexels.</figcaption>
+ </figure>
+</div></section>
+
+<section class="keys" id="inside"><div class="wrap">
+ <h2>What's inside</h2>
+ <p class="intro">Try the first page of Forest Plus XL. Select a key to see what it does. This demo leaves your Mac and OBS untouched.</p>
+ <div class="inside" id="preview">
+  <div class="deck" id="keys" role="group" aria-label="First page of Forest Plus XL"></div>
+  <noscript><img src="images/home.png" width="1268" height="488" alt="First three rows of Forest Plus XL with audio, desktop and OBS controls"></noscript>
+  <div class="detail" aria-live="polite" aria-atomic="true">
+   <div id="zoom" aria-hidden="true"></div>
+   <div><h3 id="name">Forest Plus XL</h3><p id="tip">Enable JavaScript to explore all 32 keys.</p></div>
   </div>
-  <figure>
-   <img src="images/mochi-grove-xl.jpg" width="2560" height="1440" alt="Illustrative mockup of woodland mushrooms across four rows on a Stream Deck XL" fetchpriority="high">
-   <figcaption>Photo illustration with sample readings. Device photo by Josh Sorenson on Pexels.</figcaption>
+ </div>
+ <h3 id="profiles">Six ready-to-use profiles</h3>
+ <p class="intro">Start with all 366 commands or import just the layouts you need. Each profile uses the same plugin.</p>
+ <table>
+  <thead><tr><th scope="col">Profile</th><th scope="col">What you can do</th><th scope="col">Layout</th></tr></thead>
+  <tbody>
+   <tr><td><a href="#preview">Forest Plus XL</a></td><td>Keep the full set together, from sound and scenes to app shortcuts.</td><td>366 commands · 13 pages</td></tr>
+   <tr><td><a href="#obs">Neon XL</a></td><td>Run OBS Studio with dedicated scene, source, audio and output controls.</td><td>57 commands · 2 pages</td></tr>
+   <tr><td><a href="#mac">Mac XL</a></td><td>Arrange windows, manage files, control music and check system activity.</td><td>83 commands · 3 pages</td></tr>
+   <tr><td><a href="#apps">Wild XL</a></td><td>Launch 20 Mac apps and use seven shortcuts for each.</td><td>160 commands · 6 pages</td></tr>
+   <tr><td><a href="#editors">Codex + Claude XL</a></td><td>Use 33 controls per app, including a shared page for menu navigation.</td><td>66 commands · 3 pages</td></tr>
+   <tr><td>Still XL</td><td>Customize a second copy of Forest Plus and keep the original intact.</td><td>366 commands · 13 pages</td></tr>
+  </tbody>
+ </table>
+</div></section>
+
+<section class="row" id="meters"><div class="wrap">
+ <h2>Live readings on the keys</h2>
+ <div class="body">
+  <p>Check CPU activity, follow the stopwatch and see how long OBS has been recording. The audio bar follows the signal. The number shows gain in dB, and a red MUTED label appears when the input is off.</p>
+  <figure class="readouts">
+   <img src="images/readouts.gif" width="616" height="160" loading="lazy" alt="Examples of CPU use, a stopwatch, OBS audio levels and the recording timer">
+   <figcaption>Sample readings · The illustrations stay still while the values change.</figcaption>
   </figure>
- </section>
- <section id="preview" class="preview">
-  <div class="wrap">
-   <small class="kicker">Forest Plus XL &nbsp; / &nbsp; Page 01 of 13</small>
-   <div class="split">
-    <h2>Take a seat at the desk.</h2>
-    <p>Select a key to see what it does. This preview leaves your Mac and OBS untouched.</p>
-   </div>
-   <div class="deck" id="keys" role="group" aria-label="First page of Forest Plus XL"></div>
-   <div class="detail" aria-live="polite" aria-atomic="true"><strong id="name">Forest Plus XL</strong><div id="tip">Enable JavaScript to explore this layout.</div></div>
-   <noscript><img src="images/home.png" width="1268" height="488" alt="The first three rows of Forest Plus XL"></noscript>
-   <aside>Try the microphone in the top row or the Record key at the end of row three.</aside>
-  </div>
- </section>
- <section class="wrap pair section">
-  <div>
-   <small class="kicker">During the show</small>
-   <h2>Is the mic muted?</h2>
-   <p>Look for the red MUTED label. When the input is on, the number shows gain in dB and the bar follows incoming sound. The illustration stays still, so you can spot each change.</p>
-  </div>
-  <figure>
-   <img src="images/readouts.gif" width="616" height="160" alt="Example CPU activity graph, counting stopwatch, muted input and recording timer" loading="lazy">
-   <figcaption>Sample readings · CPU, stopwatch, OBS audio and recording</figcaption>
-  </figure>
- </section>
- <section class="wrap section rule" id="inside">
-  <small class="kicker">Inside the download</small>
-  <h2>Pick the controls you use.</h2>
-  <div class="stats">
-   <div><h3><b>57</b>OBS Studio</h3><p>Preview a scene, take it live and monitor your recording from Neon XL.</p></div>
-   <div><h3><b>83</b>Mac controls</h3><p>Open folders, arrange windows, control music and start timers in Mac XL.</p></div>
-   <div><h3><b>160</b>App shortcuts</h3><p>Wild XL gives each of 20 apps a launch key and seven shortcuts, from Finder to Keynote.</p></div>
-   <div><h3><b>66</b>Codex &amp; Claude</h3><p>Use 33 keys per app to switch windows, navigate menus or find text. Claude also includes editable clipboard prompts.</p></div>
-  </div>
-  <p>Forest Plus XL brings every command together on 13 pages. Still XL gives you a spare copy to customize. Use the offline Field Guide to look up any key by name, app or position.</p>
- </section>
- <section class="wrap pair section rule">
-  <div>
-   <small class="kicker">Four looks</small>
-   <h2>Same action. Your artwork.</h2>
-   <p>Choose a painted scene in Grove, a little forest character in Moss, a natural specimen in Wild or a bright silhouette in Neon. Set a different look on each key without changing the command.</p>
-  </div>
-  <figure>
-   <img src="images/styles.png" width="1268" height="644" loading="lazy" alt="Eight sound and playback actions illustrated in four different styles">
-   <figcaption>From top to bottom · Grove, Moss, Wild and Neon</figcaption>
-  </figure>
- </section>
- <section class="wrap section rule pair how" id="requirements">
-  <div>
-   <small class="kicker">Compatibility &amp; setup</small>
-   <h2>Before you install</h2>
-  </div>
-  <div>
-   <details open><summary>Will this work on my desk?</summary><p>Use a Mac running macOS 13 or later, Stream Deck desktop 6.9 or later and a 32-key XL. Hardware and third-party apps are separate. Some actions require Accessibility or Automation permissions, default keyboard shortcuts and an active document or workspace.</p></details>
-   <details><summary>Which 20 apps have shortcut rows?</summary><p>Finder, Safari, Chrome, Firefox, TextEdit, Notes, Calendar, Mail, Preview, Music, VLC, Keynote, Pages, Numbers, Word, Excel, PowerPoint, Terminal, Reminders and QuickTime Player. Codex and Claude have an additional dedicated layout.</p></details>
-   <details><summary>How do I connect OBS?</summary><p>Enable obs-websocket 5 with authentication. Choose your own scenes, sources and filters on their keys. Rehearse offline first. In Studio Mode, Next PVW cues the next preview and Take sends it to Program. The Record key starts recording on a tap.</p></details>
-   <details><summary>Do the model controls work in every window?</summary><p>Open an active conversation in the desktop app first. The available controls depend on the app version and which menus the app exposes through Accessibility. If a model is unavailable through the key, select it in the app.</p></details>
-   <details><summary>How do I get started?</summary><p>Extract the ZIP, open the plugin installer and import Forest Plus XL. Tap the fourth key in the bottom row to start the stopwatch. Tap again to pause or hold to reset. Open START HERE.txt for permissions and setup, or Field Guide.html to find any command offline.</p></details>
-  </div>
- </section>
- <section class="wrap offer" id="price">
-  <small class="kicker">Mochi Grove &nbsp; / &nbsp; Mac &amp; Stream Deck XL</small>
-  <h2>US$7.99 once</h2>
-  <p>One plugin, six XL profiles, setup instructions and a searchable offline guide to all 366 commands.</p>
-  <div class="actions"><a class="button primary" href="https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl">Buy on itch.io</a><a class="button" href="https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl">Buy on Gumroad</a></div>
-  <p class="hint">Choose either store. Both deliver the same ZIP after checkout.</p>
- </section>
+ </div>
+</div></section>
+
+<section class="keys" id="controls"><div class="wrap">
+ <h2>Controls by task</h2>
+ <div class="set">
+  <section id="obs">
+   <div class="samples" role="img" aria-label="OBS controls including Scene, Source Tally, Virtual Camera, Replay, Push to Talk, Fade, Lower Third and Countdown"><img src="images/obs-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
+   <h3>OBS Studio</h3>
+   <p>Cue a camera in Preview and check the shot before taking it live. Hold to talk, fade a source or save the last replay.</p>
+  </section>
+  <section id="mac">
+   <div class="samples" role="img" aria-label="Mac keys for window placement, Dark Mode, Shortcuts, screen lock, keeping the Mac awake, network activity and focus sessions"><img src="images/mac-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
+   <h3>Mac controls</h3>
+   <p>Put two windows side by side, run a Shortcut or keep the Mac awake during a presentation. Start a focus timer when the show wraps.</p>
+  </section>
+  <section id="apps">
+   <div class="samples" role="img" aria-label="Shortcuts for Safari, Notes, Calendar, Mail, Music, VLC, Keynote and PowerPoint"><img src="images/apps-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
+   <h3>20 everyday apps</h3>
+   <p>Reopen a Safari tab, turn a note into a checklist or start a Keynote presentation. <a href="#app-list">See all 20 apps</a>.</p>
+  </section>
+  <section id="editors">
+   <div class="samples" role="img" aria-label="Codex and Claude controls for threads, files, search, terminal, prompts and model menus"><img src="images/editors-keys.svg" width="624" height="304" loading="lazy" decoding="async" alt=""></div>
+   <h3>Codex &amp; Claude</h3>
+   <p>Show or hide either app, find a file in Codex or copy a prompt for review in Claude. Open a model menu from an active conversation. <a href="#models">Check menu support</a>.</p>
+  </section>
+ </div>
+</div></section>
+
+<section class="row" id="styles"><div class="wrap">
+ <h2>Four styles for each key</h2>
+ <div class="body">
+  <p>Change a key’s artwork in Stream Deck and keep its action. Compare the same eight sound and playback controls below.</p>
+  <p class="muted"><strong>Grove</strong> has painted scenes, <strong>Moss</strong> has little woodland characters, <strong>Wild</strong> shows natural mushrooms and <strong>Neon</strong> lights them in color.</p>
+ </div>
+ <div class="style-sheet">
+  <div class="look" style="--row:0"><h3>Grove</h3><div class="tiles" role="img" aria-label="Volume down and up, mute, mic mute and levels, previous track and playback in Grove"><i style="--col:0"></i><i style="--col:1"></i><i style="--col:2"></i><i style="--col:3"></i><i style="--col:4"></i><i style="--col:5"></i><i style="--col:6"></i><i style="--col:7"></i></div></div>
+<div class="look" style="--row:1"><h3>Moss</h3><div class="tiles" role="img" aria-label="Volume down and up, mute, mic mute and levels, previous track and playback in Moss"><i style="--col:0"></i><i style="--col:1"></i><i style="--col:2"></i><i style="--col:3"></i><i style="--col:4"></i><i style="--col:5"></i><i style="--col:6"></i><i style="--col:7"></i></div></div>
+<div class="look" style="--row:2"><h3>Wild</h3><div class="tiles" role="img" aria-label="Volume down and up, mute, mic mute and levels, previous track and playback in Wild"><i style="--col:0"></i><i style="--col:1"></i><i style="--col:2"></i><i style="--col:3"></i><i style="--col:4"></i><i style="--col:5"></i><i style="--col:6"></i><i style="--col:7"></i></div></div>
+<div class="look" style="--row:3"><h3>Neon</h3><div class="tiles" role="img" aria-label="Volume down and up, mute, mic mute and levels, previous track and playback in Neon"><i style="--col:0"></i><i style="--col:1"></i><i style="--col:2"></i><i style="--col:3"></i><i style="--col:4"></i><i style="--col:5"></i><i style="--col:6"></i><i style="--col:7"></i></div></div>
+ </div>
+</div></section>
+
+<section class="row" id="requirements"><div class="wrap">
+ <h2>Setup</h2>
+ <div class="body">
+  <p>Use a <strong>32-key Stream Deck XL</strong>, a Mac running <strong>macOS 13 or later</strong> and <strong>Stream Deck 6.9 or later</strong>. Some actions require Accessibility or Automation permissions.</p>
+  <ol>
+   <li>Extract the ZIP and open <code>com.deckatelier.sporeboard.streamDeckPlugin</code>. Confirm installation in Stream Deck.</li>
+   <li>Open the Profiles folder, import <strong>Mochi Grove Forest Plus XL</strong> and select your XL.</li>
+   <li>Tap <strong>Stopwatch</strong>, fourth from the left in the bottom row. Tap again to pause or hold to reset.</li>
+  </ol>
+  <p class="muted">Use <code>START HERE.txt</code> for permissions and OBS setup. Search <code>Field Guide.html</code> offline by command, app or key position.</p>
+ </div>
+</div></section>
+
+<section class="row" id="price"><div class="wrap">
+ <h2>Get Mochi Grove</h2>
+ <div class="body">
+  <p><strong>US$7.99 once.</strong> You get the Mac plugin, six XL profiles, all four styles, installation instructions and the searchable guide. No subscription.</p>
+  <div class="checkout"><a class="btn primary" href="https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl">Buy on itch.io · $7.99</a><a class="btn" href="https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl">Buy on Gumroad · $7.99</a></div>
+  <p class="how">Choose either store. Both deliver the same ZIP after checkout.</p>
+ </div>
+</div></section>
+
+<section class="row" id="faq"><div class="wrap">
+ <h2>FAQ</h2>
+ <div class="body">
+  <h3>Which microphone does the first row control?</h3>
+  <p>It controls the Mac’s audio input. To mute just one OBS source, add an OBS Mute key and select that source.</p>
+  <h3>How do I connect my own OBS scenes?</h3>
+  <p>Enable obs-websocket 5 with authentication and connect the plugin. Select your own scenes, sources and filters on the keys. Rehearse offline first. In Studio Mode, Next PVW cues the next scene and Take sends it to Program.</p>
+  <h3 id="app-list">Which apps have shortcut rows?</h3>
+  <p>Finder, Safari, Chrome, Firefox, TextEdit, Notes, Calendar, Mail, Preview, Music, VLC, Keynote, Pages, Numbers, Word, Excel, PowerPoint, Terminal, Reminders and QuickTime Player. Install the apps you use. Shortcuts rely on their default bindings and the active window.</p>
+  <h3 id="models">Can I change models from the XL?</h3>
+  <p>Open a conversation in the Codex or Claude desktop app. Selection depends on which menu items the installed version exposes through macOS Accessibility. If a model is unavailable from the key, choose it in the app.</p>
+  <h3>What does SET UP mean?</h3>
+  <p>Select that key in Stream Deck and choose its target, such as a folder, source or scene.</p>
+ </div>
+</div></section>
 </main>
-<footer class="wrap"><span>Independent software by <a href="https://github.com/srdjankotarlic" rel="author">Srdjan Kotarlic</a></span><a href="#preview">Back to the keys ↑</a></footer>
+<footer><div class="wrap">
+ <p>Independent software by <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>. Hardware, apps and third-party subscriptions are separate.</p>
+ <a href="#home">Back to top ↑</a>
+</div></footer>
 <script src="keys.js"></script>
 <script>
 const grid=document.getElementById('keys')
@@ -120,6 +173,8 @@ buttons.concat([{name:'Next page',tip:'On your XL, this arrow opens the Workspac
  if(e.jpg){const im=new Image();im.src='data:image/jpeg;base64,'+e.jpg;im.alt='';im.width=144;im.height=144;b.append(im)}else b.textContent='→'
  b.onclick=()=>{
   for(const x of grid.children)x.setAttribute('aria-pressed',String(x===b))
+  const zoom=document.getElementById('zoom')
+  if(zoom)zoom.replaceChildren(b.firstChild.cloneNode(true))
   document.getElementById('name').textContent=e.name
   const text=i===20?'Transition from Preview to Program with Auto, Cut or a chosen transition.':e.tip
   document.getElementById('tip').textContent=[text,note[i]].filter(Boolean).join(' ')

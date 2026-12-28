@@ -1,14 +1,16 @@
-<p align="center"><img src="docs/images/icon.png" width="108" alt="Mochi Grove mushroom"></p>
+<p align="center"><img src="docs/images/icon.png" width="160" alt="Mochi Grove mushroom"></p>
 
 # Mochi Grove for Stream Deck XL · Mac, OBS Studio, Codex & Claude
 
-**366 illustrated controls · Six XL profiles · US$7.99 once**
+**366 illustrated controls and six profiles for US$7.99 once.** Mac only. Requires the 32-key Stream Deck XL.
 
 Watch the recording clock, cue the next scene and mute your mic from your Stream Deck. Each command has its own mushroom illustration in the Grove style, with a label and a small symbol to help you find it during a show.
 
+By [Srdjan Kotarlic](https://srdjankotarlic.github.io/), independent developer of live-production tools.
+
 **[Buy on itch.io · $7.99](https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl)** &nbsp; · &nbsp; **[Buy on Gumroad · $7.99](https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl)**
 
-[Try all 32 keys](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#preview) · [What's included](#whats-included) · [Compatibility](#compatibility) · [Getting started](#getting-started)
+[Website](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/) · [Try all 32 keys](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#preview) · [What's included](#whats-included) · [Compatibility](#compatibility) · [Getting started](#getting-started)
 
 ![Illustrative hardware mockup with the Mochi Grove artwork on an XL](docs/images/mochi-grove-xl.jpg)
 
@@ -25,6 +27,14 @@ Watch the recording clock, cue the next scene and mute your mic from your Stream
 | **33 for Claude** | Switch to Claude, find text, navigate its interface and copy an editable prompt for review. |
 
 ![The first three rows of Forest Plus XL with sound, Mac and OBS controls](docs/images/home.png)
+
+### Controls by task
+
+| OBS Studio | Mac controls |
+| --- | --- |
+| ![Scene, tally, virtual camera, replay, talk, fade, lower third and countdown](docs/images/obs-keys.svg) | ![Window placement, Dark Mode, Shortcuts, screen lock, network and focus](docs/images/mac-keys.svg) |
+| **Everyday apps** | **Codex and Claude** |
+| ![Safari, Notes, Calendar, Mail, Music, VLC, Keynote and PowerPoint](docs/images/apps-keys.svg) | ![Threads, files, terminal, search and model menus](docs/images/editors-keys.svg) |
 
 ### Read the key while you work
 
@@ -64,4 +74,4 @@ In the key settings, switch between **Grove**, **Moss**, **Wild** and **Neon** w
 
 **[Buy on itch.io · $7.99](https://srdjankotarlic.itch.io/mochi-grove-stream-deck-xl)** &nbsp; · &nbsp; **[Buy on Gumroad · $7.99](https://kotagimna.gumroad.com/l/mochi-grove-stream-deck-xl)**
 
-By [Srdjan Kotarlic](https://github.com/srdjankotarlic), independent developer of live-production tools. Hardware, applications and any third-party subscriptions are separate.
+Hardware, applications and any third-party subscriptions are separate.

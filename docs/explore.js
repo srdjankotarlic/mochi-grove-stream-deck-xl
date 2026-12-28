@@ -25,6 +25,7 @@
   const cards = $('cards'), groups = $('groups'), modal = $('key')
   const batch = 48
   let collection = 'all', limit = batch, matches = []
+  const initialSize = () => ['all','apps'].includes(collection)?batch:controls.length
   const normalize = x => x.toLowerCase().replace(/[‑–−]/g, '-').replace(/[-_./]/g,' ').trim()
   const slug = s => normalize(s).replace(/[^a-z0-9]+/g, '-')
   const words = controls.map(c => normalize([c.name,c.label,c.group,titles[c.cat],c.tip,c.variant?'preset':''].join(' ')))
@@ -32,7 +33,7 @@
     const c = controls[i], a = element('a')
     a.href = '#key/'+c.id
     a.title = c.name
-    a.setAttribute('aria-label', titles[c.cat]+' · '+c.name)
+    a.setAttribute('aria-label', c.name.startsWith(titles[c.cat]+' · ')?c.name:titles[c.cat]+' · '+c.name)
     a.append(art(i))
     if (!mini) {
       const bits = c.name.split(' · ')
@@ -84,7 +85,7 @@
   }
   function setCollection(value, subgroup = '', reset = true) {
     collection = Object.hasOwn(titles,value) ? value : 'all'
-    limit = collection==='all' || collection==='apps'?batch:controls.length
+    limit = initialSize()
     if (reset) $('query').value = ''
     for (const b of groups.children) b.setAttribute('aria-pressed', String(b.dataset.cat===collection))
     const filter = $('filter')
@@ -114,8 +115,8 @@
     b.onclick = () => {setCollection(id); rememberFilter()}
     groups.append(b)
   }
-  $('query').oninput = () => {limit=batch; draw()}
-  $('filter').onchange = () => {limit=batch; draw(); rememberFilter()}
+  $('query').oninput = () => {limit=initialSize(); draw()}
+  $('filter').onchange = () => {limit=initialSize(); draw(); rememberFilter()}
   $('artwork').onchange = () => {cards.dataset.look=$('artwork').value.toLowerCase()}
   $('reset').onclick = () => {setCollection('all'); rememberFilter(); $('query').focus({preventScroll:true})}
   function reveal(n) {
@@ -127,7 +128,7 @@
   $('more').onclick = () => reveal(limit+batch)
   $('all').onclick = () => reveal(matches.length)
   $('allTop').onclick = () => {limit=matches.length; draw(); cards.children[0]?.focus({preventScroll:true})}
-  $('collapse').onclick = () => {limit=batch; draw(); $('catalog').scrollIntoView()}
+  $('collapse').onclick = () => {limit=initialSize(); draw(); $('catalog').scrollIntoView()}
   setCollection('all')
 
   // Each preview uses the placements and navigation of its corresponding XL profile.

@@ -16,6 +16,12 @@ By [Srdjan Kotarlic](https://srdjankotarlic.github.io/), independent developer o
 
 *Photo illustration using the plugin’s own key designs and sample readings. Device photo by Josh Sorenson on Pexels.*
 
+## Watch the film
+
+<a href="https://www.youtube.com/shorts/3trqasxCEE8"><img src="docs/images/mochi-grove-rain.jpg" width="270" alt="Mushrooms growing from the keys of a Stream Deck XL. Opens the film on YouTube"></a>
+
+*[It rained on my Stream Deck](https://www.youtube.com/shorts/3trqasxCEE8), 14 seconds with sound. 3D animation with the real key artwork and sample readings.*
+
 ## What's included
 
 [**Browse all 366 illustrated keys**](https://srdjankotarlic.github.io/mochi-grove-stream-deck-xl/#catalog) · [**Read every command description**](COMMANDS.md)
